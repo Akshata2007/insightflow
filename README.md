@@ -122,8 +122,8 @@ Developed as a portfolio project to explore Python-based data analytics, AI inte
 ### 2. Sales Analysis
 ![Sales Analysis](demo%202.png)
 
-### 3. Inventory Analysis
-![Inventory Analysis](demo%203.png)
+### 3. Inventory Recommendations by AI 
+![Inventory Reccomendations](demo%203.png)
 
-### 4. Marketing Recommendations
-![Marketing Recommendations](demo%204.png)
+### 4. Marketing Analysis
+![Marketing Analysis](demo%204.png)
