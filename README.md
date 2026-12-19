@@ -117,13 +117,13 @@ Developed as a portfolio project to explore Python-based data analytics, AI inte
 ## Project Demo
 
 ### 1. Workbook Overview
-![Workbook Overview](demo1.png)
+![Workbook Overview](demo%201.png)
 
 ### 2. Sales Analysis
-![Sales Analysis](demo2.png)
+![Sales Analysis](demo%202.png)
 
 ### 3. Inventory Analysis
-![Inventory Analysis](demo-3.png)
+![Inventory Analysis](demo%203.png)
 
 ### 4. Marketing Recommendations
-![Marketing Recommendations](demo-4.png)
+![Marketing Recommendations](demo%204.png)
