@@ -113,3 +113,17 @@ Working prototype with local processing, API deployment and Make.com automation 
 Akshata Marathe
 
 Developed as a portfolio project to explore Python-based data analytics, AI integration, backend development and workflow automation.
+
+## Project Demo
+
+### 1. Workbook Overview
+![Workbook Overview](demo-1.png)
+
+### 2. Sales Analysis
+![Sales Analysis](demo-2.png)
+
+### 3. Inventory Analysis
+![Inventory Analysis](demo-3.png)
+
+### 4. Marketing Recommendations
+![Marketing Recommendations](demo-4.png)
