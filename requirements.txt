@@ -1,0 +1,11 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+openpyxl>=3.1
+xlrd>=2.0
+fastapi
+uvicorn
+python-multipart
+requests
+python-dotenv
+pypdf>=4.0

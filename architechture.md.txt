@@ -1,0 +1,31 @@
+# InsightFlow Architecture
+
+## System Workflow
+
+```mermaid
+flowchart TD
+    A["User uploads business file to Google Drive"] --> B["Make.com detects and downloads file"]
+    B --> C["HTTP POST to FastAPI on Render"]
+    C --> D["File validation and processing"]
+    D --> E["Python Reporting Engine"]
+    E --> F["Pandas and NumPy Analysis"]
+    E --> G["Data Quality Checks"]
+    E --> H["Gemini AI Insights"]
+    F --> I["Excel Report"]
+    G --> K["Data Quality CSV"]
+    H --> I
+    H --> J["PDF Report"]
+    I --> L["Make.com downloads generated files"]
+    J --> L
+    K --> L
+    L --> M["Google Drive output folder"]
+```
+
+## Main Components
+
+- **Make.com:** Automates file upload, API requests and report delivery.
+- **FastAPI:** Receives uploaded files and exposes processing and download endpoints.
+- **Python:** Performs data analysis, validation and report generation.
+- **Gemini AI:** Generates contextual business insights and recommendations.
+- **Render:** Hosts the API.
+- **Google Drive:** Stores input files and generated reports.

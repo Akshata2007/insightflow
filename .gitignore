@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+
+# Generated files
+uploads/
+api_reports/
+reports/
+
+# Local development
+.DS_Store
+.idea/
+.vscode/
